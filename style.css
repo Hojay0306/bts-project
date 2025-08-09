@@ -1,0 +1,18 @@
+/*breakpoint for medium*/
+
+@media(min-width:768px) {
+    .news-input {
+        width: 50%;
+    }
+}
+
+#boxes.card {
+    min-height: 300px;
+}
+
+#learn img {}
+
+#instructors img {
+    width: 50%;
+    background-color: rgba(182, 193, 189, 0.071);
+}
